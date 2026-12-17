@@ -155,3 +155,11 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# --- Night Shift ---
+!.env.example
+# agent checkpoint state (local only; run logs in runs/ ARE committed)
+state/
+.omega/
+# working copy of the target repo the agents test
+workspace/
