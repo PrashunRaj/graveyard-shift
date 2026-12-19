@@ -1,8 +1,8 @@
 import { appendFileSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { resolve } from 'node:path';
 
-export const log = (runId: string, message: string) => {
-  const dir = resolve('runs', runId);
+export const log = (baseDir: string, runId: string, message: string) => {
+  const dir = resolve(baseDir, 'runs', runId);
   if (!existsSync(dir)) {
     mkdirSync(dir, { recursive: true });
   }

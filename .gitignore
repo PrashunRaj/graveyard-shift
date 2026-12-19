@@ -163,3 +163,6 @@ state/
 .omega/
 # working copy of the target repo the agents test
 workspace/
+
+# third-party reference code for Tirion (not part of the project)
+.reference/
